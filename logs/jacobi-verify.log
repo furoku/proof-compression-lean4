@@ -1,0 +1,66 @@
+warning: mathlib: repository has local changes:
+  /home/hatch/workspace/crispr9/lean-feeltest-2026-11-10/lean_feeltest/.lake/packages/mathlib
+warning: plausible: repository has local changes:
+  /home/hatch/workspace/crispr9/lean-feeltest-2026-11-10/lean_feeltest/.lake/packages/plausible
+warning: LeanSearchClient: repository has local changes:
+  /home/hatch/workspace/crispr9/lean-feeltest-2026-11-10/lean_feeltest/.lake/packages/LeanSearchClient
+warning: importGraph: repository has local changes:
+  /home/hatch/workspace/crispr9/lean-feeltest-2026-11-10/lean_feeltest/.lake/packages/importGraph
+warning: proofwidgets: repository has local changes:
+  /home/hatch/workspace/crispr9/lean-feeltest-2026-11-10/lean_feeltest/.lake/packages/proofwidgets
+warning: aesop: repository has local changes:
+  /home/hatch/workspace/crispr9/lean-feeltest-2026-11-10/lean_feeltest/.lake/packages/aesop
+warning: Qq: repository has local changes:
+  /home/hatch/workspace/crispr9/lean-feeltest-2026-11-10/lean_feeltest/.lake/packages/Qq
+warning: batteries: repository has local changes:
+  /home/hatch/workspace/crispr9/lean-feeltest-2026-11-10/lean_feeltest/.lake/packages/batteries
+warning: Cli: repository has local changes:
+  /home/hatch/workspace/crispr9/lean-feeltest-2026-11-10/lean_feeltest/.lake/packages/Cli
+/home/hatch/workspace/proof-compression/f-expansion/JacobiViaEisenstein.lean:314:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/home/hatch/workspace/proof-compression/f-expansion/JacobiViaEisenstein.lean:314:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/home/hatch/workspace/proof-compression/f-expansion/JacobiViaEisenstein.lean:317:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/home/hatch/workspace/proof-compression/f-expansion/JacobiViaEisenstein.lean:317:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/home/hatch/workspace/proof-compression/f-expansion/JacobiViaEisenstein.lean:320:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/home/hatch/workspace/proof-compression/f-expansion/JacobiViaEisenstein.lean:320:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/home/hatch/workspace/proof-compression/f-expansion/JacobiViaEisenstein.lean:323:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/home/hatch/workspace/proof-compression/f-expansion/JacobiViaEisenstein.lean:323:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/home/hatch/workspace/proof-compression/f-expansion/JacobiViaEisenstein.lean:336:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'qr_eisenstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'legendreSymE_reciprocity'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'jacobiSymE.quadratic_reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'jacobiSymE.quadratic_reciprocity'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'legendreSym_at_twoE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'jacobiSymE.at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'jacobiSymE.at_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'jacobiSymE.at_neg_two' depends on axioms: [propext, Classical.choice, Quot.sound]
