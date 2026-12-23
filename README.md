@@ -15,6 +15,9 @@ alphaXiv 2611.proof-compression-quadratic-reciprocity-lean4).
     derivation of reciprocity (`qr_zolotarev`).
   - `JacobiViaEisenstein.lean` — the Jacobi-symbol theory on the
     Eisenstein route (`jacobiSymE.quadratic_reciprocity` and support).
+  - `Veklych.lean` — Veklych's one-page proof formalized
+    (`qr_veklych`); an independent route using neither Gauss's lemma
+    nor Eisenstein's lemma.
 - `measurement/` — the M4 (proof-term size) measurement files and the
   measurement records.
   - `TermSizeCheck.lean` — measures Mathlib's
@@ -24,8 +27,11 @@ alphaXiv 2611.proof-compression-quadratic-reciprocity-lean4).
   - `measure_terms_jacobi.lean` — `JacobiViaEisenstein.lean` with the
     node counter appended; measures `jacobiSymE.quadratic_reciprocity`
     and `legendreSym_at_twoE`.
-  - `measurements-draft.md`, `measurements-f.md` — the measurement
-    records the paper's numbers were taken from.
+  - `measure_terms_veklych.lean` — `Veklych.lean` with the node
+    counter appended; measures `qr_veklych`.
+  - `measurements-draft.md`, `measurements-f.md`,
+    `measurements-veklych.md` — the measurement records the paper's
+    numbers were taken from.
 - `logs/` — verification and measurement logs from the original runs
   (`verify.log`, `zolotarev-verify.log`, `zolotarev-qr-verify.log`,
   `jacobi-verify.log`, `termsize.log`, `cache-get.log`).
@@ -56,8 +62,11 @@ alphaXiv 2611.proof-compression-quadratic-reciprocity-lean4).
   - `qr_zolotarev`: 20,847
   - `jacobiSymE.quadratic_reciprocity`: 1,359
   - `legendreSym_at_twoE`: 88,607
+  - `qr_veklych`: 123,825
 - M3 (route-specific dependencies) is a sum over the route-specific
   files listed in `measurement/measurements-draft.md`; it is an
   approximation by construction (see the paper, Sections 3 and 8).
-- The Veklych figures (470–780 lines) are a component-wise estimate,
-  not a measurement; see `worklogs/veklych-estimate.md`.
+- The Veklych route is measured, not estimated: `Veklych.lean` is
+  1,036 lines and `qr_veklych` is 123,825 nodes; see
+  `measurement/measurements-veklych.md`. The earlier component-wise
+  estimate (470–780 lines) is kept in `worklogs/veklych-estimate.md`.
